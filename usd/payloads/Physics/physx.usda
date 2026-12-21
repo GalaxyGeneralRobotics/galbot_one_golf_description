@@ -148,6 +148,9 @@ def "galbot_one_golf"
             prepend apiSchemas = ["PhysxJointAPI"]
         )
         {
+            float drive:angular:physics:damping = 0.0610865238
+            float drive:angular:physics:targetVelocity = 0
+            float physxJoint:armature = 0.01
             float physxJoint:maxJointVelocity = 28.647888
         }
 
@@ -259,6 +262,9 @@ def "galbot_one_golf"
             prepend apiSchemas = ["PhysxJointAPI"]
         )
         {
+            float drive:angular:physics:damping = 0.0610865238
+            float drive:angular:physics:targetVelocity = 0
+            float physxJoint:armature = 0.01
             float physxJoint:maxJointVelocity = 28.647888
         }
 

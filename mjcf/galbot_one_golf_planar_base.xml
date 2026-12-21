@@ -157,7 +157,7 @@
                                                     <geom type="mesh" class="visual" name="left_gripper_base_link_visual_1" mesh="left_gripper_base_link_base_link_1" material="mtl_meshes_meshes_visual_end_effectors_galbot_gripper_base_link_M_end_effectors_galbot_gripper_base_link_plastic_black" />
                                                     <body name="left_gripper_r_knuckle_link" pos="0.0745 0 0.0385" quat="0.5742 0.5742 -0.4127 0.4127">
                                                       <inertial pos="0.024101 0 0" mass="0.0070682" diaginertia="9.2131e-08 1.559e-06 1.4931e-06" />
-                                                      <joint name="left_gripper_joint" type="hinge" range="0.0 1.703" axis="0 0 -1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                                      <joint name="left_gripper_joint" type="hinge" range="0.0 1.703" axis="0 0 -1" stiffness="0.0" armature="0.01" damping="3.15" frictionloss="0.05" />
                                                       <geom name="left_gripper_r_knuckle_link_collision_0" type="mesh" mesh="left_gripper_r_knuckle_link_collision_link_1_collision_01" class="collision" />
                                                       <geom name="left_gripper_r_knuckle_link_collision_1" type="mesh" mesh="left_gripper_r_knuckle_link_collision_link_1_collision_02" class="collision" />
                                                       <geom name="left_gripper_r_knuckle_link_collision_2" type="mesh" mesh="left_gripper_r_knuckle_link_collision_link_1_collision_03" class="collision" />
@@ -323,7 +323,7 @@
                                                     <geom type="mesh" class="visual" name="right_gripper_base_link_visual_1" mesh="left_gripper_base_link_base_link_1" material="mtl_meshes_meshes_visual_end_effectors_galbot_gripper_base_link_M_end_effectors_galbot_gripper_base_link_plastic_black" />
                                                     <body name="right_gripper_r_knuckle_link" pos="0.0745 0 0.0385" quat="0.5742 0.5742 -0.4127 0.4127">
                                                       <inertial pos="0.024101 0 0" mass="0.0070682" diaginertia="9.2131e-08 1.559e-06 1.4931e-06" />
-                                                      <joint name="right_gripper_joint" type="hinge" range="0.0 1.703" axis="0 0 -1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                                      <joint name="right_gripper_joint" type="hinge" range="0.0 1.703" axis="0 0 -1" stiffness="0.0" armature="0.01" damping="3.15" frictionloss="0.05" />
                                                       <geom name="right_gripper_r_knuckle_link_collision_0" type="mesh" mesh="left_gripper_r_knuckle_link_collision_link_1_collision_01" class="collision" />
                                                       <geom name="right_gripper_r_knuckle_link_collision_1" type="mesh" mesh="left_gripper_r_knuckle_link_collision_link_1_collision_02" class="collision" />
                                                       <geom name="right_gripper_r_knuckle_link_collision_2" type="mesh" mesh="left_gripper_r_knuckle_link_collision_link_1_collision_03" class="collision" />
@@ -721,7 +721,7 @@
     <position name="left_arm_joint5" joint="left_arm_joint5" kp="3000.0" kv="300.0" ctrlrange="-2.916972222 2.916972222" forcerange="-30.0 30.0" />
     <position name="left_arm_joint6" joint="left_arm_joint6" kp="1000.0" kv="100.0" ctrlrange="-0.8226646259971648 0.7353981633974483" forcerange="-30.0 30.0" />
     <position name="left_arm_joint7" joint="left_arm_joint7" kp="1000.0" kv="100.0" ctrlrange="-1.538202778 1.538202778" forcerange="-30.0 30.0" />
-    <position name="left_gripper_joint" joint="left_gripper_joint" kp="100.0" kv="20.0" ctrlrange="0.0 1.703" forcerange="-5.0 5.0" />
+    <position name="left_gripper_joint" joint="left_gripper_joint" kp="200.0" kv="0.35" ctrlrange="0.0 1.703" forcerange="-3.825 3.825" />
     <position name="right_arm_joint1" joint="right_arm_joint1" kp="5000.0" kv="500.0" ctrlrange="-3.00432619 3.00432619" forcerange="-180.0 180.0" />
     <position name="right_arm_joint2" joint="right_arm_joint2" kp="5000.0" kv="500.0" ctrlrange="-1.608062789 1.608062789" forcerange="-180.0 180.0" />
     <position name="right_arm_joint3" joint="right_arm_joint3" kp="3000.0" kv="300.0" ctrlrange="-2.916972222 2.916972222" forcerange="-60.0 60.0" />
@@ -729,7 +729,7 @@
     <position name="right_arm_joint5" joint="right_arm_joint5" kp="3000.0" kv="300.0" ctrlrange="-2.916972222 2.916972222" forcerange="-30.0 30.0" />
     <position name="right_arm_joint6" joint="right_arm_joint6" kp="1000.0" kv="100.0" ctrlrange="-0.7353981633974483 0.8226646259971648" forcerange="-30.0 30.0" />
     <position name="right_arm_joint7" joint="right_arm_joint7" kp="1000.0" kv="100.0" ctrlrange="-1.538202778 1.538202778" forcerange="-30.0 30.0" />
-    <position name="right_gripper_joint" joint="right_gripper_joint" kp="100.0" kv="20.0" ctrlrange="0.0 1.703" forcerange="-5.0 5.0" />
+    <position name="right_gripper_joint" joint="right_gripper_joint" kp="200.0" kv="0.35" ctrlrange="0.0 1.703" forcerange="-3.825 3.825" />
     <velocity name="base_x_joint" joint="base_x_joint" ctrllimited="true" kv="1000000.0" ctrlrange="-1.0 1.0" forcelimited="false" />
     <velocity name="base_y_joint" joint="base_y_joint" ctrllimited="true" kv="1000000.0" ctrlrange="-1.0 1.0" forcelimited="false" />
     <velocity name="base_yaw_joint" joint="base_yaw_joint" ctrllimited="true" kv="1000000.0" ctrlrange="-4.0 4.0" forcelimited="false" />

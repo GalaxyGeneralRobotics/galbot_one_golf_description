@@ -444,9 +444,9 @@ over "galbot_one_golf"
             prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysicsDriveAPI:angular"]
         )
         {
-            float drive:angular:physics:damping = 1
-            float drive:angular:physics:maxForce = 10
-            float drive:angular:physics:stiffness = 10
+            float drive:angular:physics:damping = 0.00610865238
+            float drive:angular:physics:maxForce = 3.825
+            float drive:angular:physics:stiffness = 3.4906585
             float drive:angular:physics:targetPosition = 0
             uniform token drive:angular:physics:type = "force"
             uniform token physics:axis = "Z"
@@ -770,9 +770,9 @@ over "galbot_one_golf"
             prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysicsDriveAPI:angular"]
         )
         {
-            float drive:angular:physics:damping = 1
-            float drive:angular:physics:maxForce = 10
-            float drive:angular:physics:stiffness = 10
+            float drive:angular:physics:damping = 0.00610865238
+            float drive:angular:physics:maxForce = 3.825
+            float drive:angular:physics:stiffness = 3.4906585
             float drive:angular:physics:targetPosition = 0
             uniform token drive:angular:physics:type = "force"
             uniform token physics:axis = "Z"

@@ -1856,7 +1856,7 @@
     <child link="right_gripper_r_knuckle_link"/>
     <origin rpy="1.5707963267948966 -1.2465 0" xyz="0.0745 0 0.0385"/>
     <axis xyz="0 0 -1"/>
-    <limit effort="50" lower="0.0" upper="1.703" velocity="0.5"/>
+    <limit effort="3.825" lower="0.0" upper="1.703" velocity="0.5"/>
   </joint>
   <joint name="right_gripper_r_inner_knuckle_joint" type="revolute">
     <parent link="right_gripper_base_link"/>
@@ -2527,7 +2527,7 @@
     <child link="left_gripper_r_knuckle_link"/>
     <origin rpy="1.5707963267948966 -1.2465 0" xyz="0.0745 0 0.0385"/>
     <axis xyz="0 0 -1"/>
-    <limit effort="50" lower="0.0" upper="1.703" velocity="0.5"/>
+    <limit effort="3.825" lower="0.0" upper="1.703" velocity="0.5"/>
   </joint>
   <joint name="left_gripper_r_inner_knuckle_joint" type="revolute">
     <parent link="left_gripper_base_link"/>
