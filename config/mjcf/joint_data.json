@@ -8,8 +8,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -420,
-          420
+          -281,
+          281
         ],
         "kv": 2000,
         "kp": 10000,
@@ -30,8 +30,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -420,
-          420
+          -281,
+          281
         ],
         "kv": 2000,
         "kp": 10000,
@@ -52,8 +52,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -280,
-          280
+          -140,
+          140
         ],
         "kv": 600,
         "kp": 6000,
@@ -74,8 +74,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -200,
-          200
+          -51,
+          51
         ],
         "kv": 160,
         "kp": 1600,
@@ -96,8 +96,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -100,
-          100
+          -51,
+          51
         ],
         "kv": 160,
         "kp": 1600,
@@ -155,17 +155,17 @@
       }
     },
     "left_arm_joint1": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.4,
+      "armature": 0.6331,
+      "stiffness": 0.0,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -180,
           180
         ],
-        "kv": 500,
+        "kv": 135,
         "kp": 5000,
         "ctrlrange": [
           -3.00432619,
@@ -177,17 +177,17 @@
       }
     },
     "left_arm_joint2": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.4,
+      "armature": 0.6331,
+      "stiffness": 0.0,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -180,
           180
         ],
-        "kv": 500,
+        "kv": 135,
         "kp": 5000,
         "ctrlrange": [
           -1.608062789,
@@ -199,18 +199,18 @@
       }
     },
     "left_arm_joint3": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.2,
+      "armature": 0.1655,
+      "stiffness": 0.0,
+      "damping": 0.2,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -60,
           60
         ],
-        "kv": 300,
-        "kp": 3000,
+        "kv": 88,
+        "kp": 3400,
         "ctrlrange": [
           -2.916972222,
           2.916972222
@@ -221,18 +221,18 @@
       }
     },
     "left_arm_joint4": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.2,
+      "armature": 0.1655,
+      "stiffness": 0.0,
+      "damping": 0.2,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -60,
           60
         ],
-        "kv": 300,
-        "kp": 3000,
+        "kv": 88,
+        "kp": 3400,
         "ctrlrange": [
           -2.5679938779914946,
           1.869862177
@@ -243,18 +243,18 @@
       }
     },
     "left_arm_joint5": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.1,
+      "armature": 0.0775,
+      "stiffness": 0.0,
+      "damping": 0.1,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -30,
           30
         ],
-        "kv": 300,
-        "kp": 3000,
+        "kv": 36,
+        "kp": 1400,
         "ctrlrange": [
           -2.916972222,
           2.916972222
@@ -265,18 +265,18 @@
       }
     },
     "left_arm_joint6": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.1,
+      "armature": 0.0775,
+      "stiffness": 0.0,
+      "damping": 0.1,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -30,
           30
         ],
-        "kv": 100,
-        "kp": 1000,
+        "kv": 36,
+        "kp": 1400,
         "ctrlrange": [
           -0.8226646259971648,
           0.7353981633974483
@@ -287,18 +287,18 @@
       }
     },
     "left_arm_joint7": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.1,
+      "armature": 0.0775,
+      "stiffness": 0.0,
+      "damping": 0.1,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -30,
           30
         ],
-        "kv": 100,
-        "kp": 1000,
+        "kv": 36,
+        "kp": 1400,
         "ctrlrange": [
           -1.538202778,
           1.538202778
@@ -309,18 +309,18 @@
       }
     },
     "left_gripper_joint": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.05,
+      "armature": 0.01,
+      "stiffness": 0.0,
+      "damping": 3.15,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -5,
-          5
+          -3.825,
+          3.825
         ],
-        "kv": 20,
-        "kp": 100,
+        "kv": 0.35,
+        "kp": 200,
         "ctrlrange": [
           0,
           1.703
@@ -328,17 +328,17 @@
       }
     },
     "right_arm_joint1": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.4,
+      "armature": 0.6331,
+      "stiffness": 0.0,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -180,
           180
         ],
-        "kv": 500,
+        "kv": 135,
         "kp": 5000,
         "ctrlrange": [
           -3.00432619,
@@ -350,17 +350,17 @@
       }
     },
     "right_arm_joint2": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.4,
+      "armature": 0.6331,
+      "stiffness": 0.0,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -180,
           180
         ],
-        "kv": 500,
+        "kv": 135,
         "kp": 5000,
         "ctrlrange": [
           -1.608062789,
@@ -372,18 +372,18 @@
       }
     },
     "right_arm_joint3": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.2,
+      "armature": 0.1655,
+      "stiffness": 0.0,
+      "damping": 0.2,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -60,
           60
         ],
-        "kv": 300,
-        "kp": 3000,
+        "kv": 88,
+        "kp": 3400,
         "ctrlrange": [
           -2.916972222,
           2.916972222
@@ -394,18 +394,18 @@
       }
     },
     "right_arm_joint4": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.2,
+      "armature": 0.1655,
+      "stiffness": 0.0,
+      "damping": 0.2,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -60,
           60
         ],
-        "kv": 300,
-        "kp": 3000,
+        "kv": 88,
+        "kp": 3400,
         "ctrlrange": [
           -1.869862177,
           2.5679938779914946
@@ -416,18 +416,18 @@
       }
     },
     "right_arm_joint5": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.1,
+      "armature": 0.0775,
+      "stiffness": 0.0,
+      "damping": 0.1,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -30,
           30
         ],
-        "kv": 300,
-        "kp": 3000,
+        "kv": 36,
+        "kp": 1400,
         "ctrlrange": [
           -2.916972222,
           2.916972222
@@ -438,18 +438,18 @@
       }
     },
     "right_arm_joint6": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.1,
+      "armature": 0.0775,
+      "stiffness": 0.0,
+      "damping": 0.1,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -30,
           30
         ],
-        "kv": 100,
-        "kp": 1000,
+        "kv": 36,
+        "kp": 1400,
         "ctrlrange": [
           -0.7353981633974483,
           0.8226646259971648
@@ -460,18 +460,18 @@
       }
     },
     "right_arm_joint7": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.1,
+      "armature": 0.0775,
+      "stiffness": 0.0,
+      "damping": 0.1,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
           -30,
           30
         ],
-        "kv": 100,
-        "kp": 1000,
+        "kv": 36,
+        "kp": 1400,
         "ctrlrange": [
           -1.538202778,
           1.538202778
@@ -482,18 +482,18 @@
       }
     },
     "right_gripper_joint": {
-      "frictionloss": 0.5,
-      "armature": 0.1,
-      "stiffness": 0.05,
-      "damping": 0.5,
+      "frictionloss": 0.05,
+      "armature": 0.01,
+      "stiffness": 0.0,
+      "damping": 3.15,
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -5,
-          5
+          -3.825,
+          3.825
         ],
-        "kv": 20,
-        "kp": 100,
+        "kv": 0.35,
+        "kp": 200,
         "ctrlrange": [
           0,
           1.703
@@ -501,19 +501,19 @@
       }
     },
     "wheel1_joint": {
-      "frictionloss": 0.02,
-      "armature": 0.01,
-      "damping": 0.1,
+      "frictionloss": 0.35,
+      "armature": 0.05,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "velocity",
         "forcerange": [
-          -120,
-          120
+          -17,
+          17
         ],
-        "kv": 50,
+        "kv": 80,
         "ctrlrange": [
-          -25,
-          25
+          -42.93509959906051,
+          42.93509959906051
         ]
       },
       "sensors": {
@@ -521,19 +521,19 @@
       }
     },
     "wheel2_joint": {
-      "frictionloss": 0.02,
-      "armature": 0.01,
-      "damping": 0.1,
+      "frictionloss": 0.35,
+      "armature": 0.05,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "velocity",
         "forcerange": [
-          -120,
-          120
+          -17,
+          17
         ],
-        "kv": 50,
+        "kv": 80,
         "ctrlrange": [
-          -25,
-          25
+          -42.93509959906051,
+          42.93509959906051
         ]
       },
       "sensors": {
@@ -541,19 +541,19 @@
       }
     },
     "wheel3_joint": {
-      "frictionloss": 0.02,
-      "armature": 0.01,
-      "damping": 0.1,
+      "frictionloss": 0.35,
+      "armature": 0.05,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "velocity",
         "forcerange": [
-          -120,
-          120
+          -17,
+          17
         ],
-        "kv": 50,
+        "kv": 80,
         "ctrlrange": [
-          -25,
-          25
+          -42.93509959906051,
+          42.93509959906051
         ]
       },
       "sensors": {
@@ -561,19 +561,19 @@
       }
     },
     "wheel4_joint": {
-      "frictionloss": 0.02,
-      "armature": 0.01,
-      "damping": 0.1,
+      "frictionloss": 0.35,
+      "armature": 0.05,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "velocity",
         "forcerange": [
-          -120,
-          120
+          -17,
+          17
         ],
-        "kv": 50,
+        "kv": 80,
         "ctrlrange": [
-          -25,
-          25
+          -42.93509959906051,
+          42.93509959906051
         ]
       },
       "sensors": {

@@ -4,8 +4,7 @@
   <xacro:arg name="wheel_name" default="omniwheel_10"/>
   <xacro:arg name="enable_passive_wheels" default="false"/>
   <xacro:property name="PI" value="3.1415926535897931"/>
-  <!-- Measured rotating output assembly: 2.268 - 0.380 - 0.082 kg. -->
-  <xacro:property name="omniwheel_output_mass" value="1.806"/>
+  <xacro:property name="omniwheel_output_mass" value="2.268"/>
   <xacro:property name="omniwheel_passive_roller_mass" value="0.05"/>
 
   <!-- 被动轮宏定义 -->
@@ -96,9 +95,8 @@
     <link name="${wheel_name}">
       <inertial>
         <xacro:if value="${enable_passive_wheels}">
-          <!-- The ten roller bodies own 0.5 kg of the 1.806 kg assembly. -->
           <origin xyz="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07"/>
-          <mass value="${float(omniwheel_output_mass) - float(num_passive_wheels) * float(omniwheel_passive_roller_mass)}"/>
+          <mass value="${round(float(omniwheel_output_mass) - float(num_passive_wheels) * float(omniwheel_passive_roller_mass), 12)}"/>
           <inertia ixx="0.004489066366996529" ixy="-2.379273632891010e-10" ixz="5.176376880170815e-10" iyy="0.002257285152503005" iyz="-2.616953691508134e-14" izz="0.002257285152547911"/>
         </xacro:if>
         <xacro:unless value="${enable_passive_wheels}">
