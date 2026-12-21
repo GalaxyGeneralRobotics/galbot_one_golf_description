@@ -91,7 +91,7 @@
                                 <inertial pos="0.0 0.0 -0.10506" mass="0.92" diaginertia="0.01075595 0.01077842 0.0007042000000000001" />
                                 <body name="left_arm_link1" quat="0.9659 0 0 0.2588">
                                   <inertial pos="0.0 0.0009699999999999999 -0.015390000000000001" mass="1.6" diaginertia="0.00332981 0.00339121 0.0016524" />
-                                  <joint name="left_arm_joint1" type="hinge" range="-3.00432619 3.00432619" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                  <joint name="left_arm_joint1" type="hinge" range="-3.00432619 3.00432619" axis="0 0 1" stiffness="0.0" armature="0.6331" damping="0.4" frictionloss="0.4" />
                                   <geom name="left_arm_link1_collision_0" type="mesh" mesh="left_arm_link1_collision_link1_left_collision_01" class="collision" />
                                   <geom name="left_arm_link1_collision_1" type="mesh" mesh="left_arm_link1_collision_link1_left_collision_02" class="collision" />
                                   <geom name="left_arm_link1_collision_2" type="mesh" mesh="left_arm_link1_collision_link1_left_collision_03" class="collision" />
@@ -99,28 +99,28 @@
                                   <geom name="left_arm_link1_visual" type="mesh" mesh="left_arm_link1_link1_left" material="mtl_meshes_meshes_visual_left_arm_link1_left_M_arm_link1" class="visual" />
                                   <body name="left_arm_link2" quat="0 0 0.7071 0.7071">
                                     <inertial pos="0.0 0.09558 0.010150000000000001" mass="1.43" diaginertia="0.01937881 0.0015791400000000001 0.018951810000000003" />
-                                    <joint name="left_arm_joint2" type="hinge" range="-1.608062789 1.608062789" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                    <joint name="left_arm_joint2" type="hinge" range="-1.608062789 1.608062789" axis="0 0 1" stiffness="0.0" armature="0.6331" damping="0.4" frictionloss="0.4" />
                                     <geom name="left_arm_link2_collision_0" type="mesh" mesh="left_arm_link2_collision_link2_left_collision_01" class="collision" />
                                     <geom name="left_arm_link2_collision_1" type="mesh" mesh="left_arm_link2_collision_link2_left_collision_02" class="collision" />
                                     <geom name="left_arm_link2_collision_2" type="mesh" mesh="left_arm_link2_collision_link2_left_collision_03" class="collision" />
                                     <geom name="left_arm_link2_visual" type="mesh" mesh="left_arm_link2_link2_left" material="mtl_meshes_meshes_visual_left_arm_link2_left_M_arm_link2" class="visual" />
                                     <body name="left_arm_link3" pos="0 0.35 0" quat="-0.3536 0.3536 -0.6124 -0.6124">
                                       <inertial pos="0.0 0.00088 -0.04936" mass="1.43" diaginertia="0.01187457 0.01178759 0.0013715" />
-                                      <joint name="left_arm_joint3" type="hinge" range="-2.916972222 2.916972222" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                      <joint name="left_arm_joint3" type="hinge" range="-2.916972222 2.916972222" axis="0 0 1" stiffness="0.0" armature="0.1655" damping="0.2" frictionloss="0.2" />
                                       <geom name="left_arm_link3_collision_0" type="mesh" mesh="left_arm_link3_collision_link3_left_collision_01" class="collision" />
                                       <geom name="left_arm_link3_collision_1" type="mesh" mesh="left_arm_link3_collision_link3_left_collision_02" class="collision" />
                                       <geom name="left_arm_link3_collision_2" type="mesh" mesh="left_arm_link3_collision_link3_left_collision_03" class="collision" />
                                       <geom name="left_arm_link3_visual" type="mesh" mesh="left_arm_link3_link3_left" material="mtl_meshes_meshes_visual_left_arm_link3_left_M_arm_link3_metal_aluminum" class="visual" />
                                       <body name="left_arm_link4" quat="0 0 0.7071 0.7071">
                                         <inertial pos="0.0 0.05614 0.019170000000000003" mass="1.1" diaginertia="0.00701388 0.00161854 0.0065011999999999995" />
-                                        <joint name="left_arm_joint4" type="hinge" range="-2.5679938779914946 1.869862177" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                        <joint name="left_arm_joint4" type="hinge" range="-2.5679938779914946 1.869862177" axis="0 0 1" stiffness="0.0" armature="0.1655" damping="0.2" frictionloss="0.2" />
                                         <geom name="left_arm_link4_collision_0" type="mesh" mesh="left_arm_link4_collision_link4_left_collision_01" class="collision" />
                                         <geom name="left_arm_link4_collision_1" type="mesh" mesh="left_arm_link4_collision_link4_left_collision_02" class="collision" />
                                         <geom type="mesh" class="visual" name="left_arm_link4_visual_0" mesh="left_arm_link4_link4_left_0" material="mtl_meshes_meshes_visual_left_arm_link4_left_M_arm_link4_glacier_white" />
                                         <geom type="mesh" class="visual" name="left_arm_link4_visual_1" mesh="left_arm_link4_link4_left_1" material="mtl_meshes_meshes_visual_left_arm_link4_left_M_arm_link4_metal_aluminum" />
                                         <body name="left_arm_link5" pos="0 0.36 0" quat="0.7071 -0.7071 0 0">
                                           <inertial pos="0.00044 0.0016899999999999999 -0.13306" mass="1.15" diaginertia="0.025809930000000002 0.02530313 0.00115848" />
-                                          <joint name="left_arm_joint5" type="hinge" range="-2.916972222 2.916972222" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                          <joint name="left_arm_joint5" type="hinge" range="-2.916972222 2.916972222" axis="0 0 1" stiffness="0.0" armature="0.0775" damping="0.1" frictionloss="0.1" />
                                           <geom name="left_arm_link5_collision_0" type="mesh" mesh="left_arm_link5_collision_link5_left_collision_01" class="collision" />
                                           <geom name="left_arm_link5_collision_1" type="mesh" mesh="left_arm_link5_collision_link5_left_collision_02" class="collision" />
                                           <geom name="left_arm_link5_collision_2" type="mesh" mesh="left_arm_link5_collision_link5_left_collision_03" class="collision" />
@@ -130,12 +130,12 @@
                                           <geom name="left_arm_link5_visual" type="mesh" mesh="left_arm_link5_link5_left" material="mtl_meshes_meshes_visual_left_arm_link5_left_M_gltf_arm_link5_glacier_white" class="visual" />
                                           <body name="left_arm_link6" quat="0.5 0.5 0.5 -0.5">
                                             <inertial pos="-0.00088 -0.0072699999999999996 -0.00011999999999999999" mass="0.47" diaginertia="0.00027557 0.00028977999999999995 0.00029684" />
-                                            <joint name="left_arm_joint6" type="hinge" range="-0.8226646259971648 0.7353981633974483" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                            <joint name="left_arm_joint6" type="hinge" range="-0.8226646259971648 0.7353981633974483" axis="0 0 1" stiffness="0.0" armature="0.0775" damping="0.1" frictionloss="0.1" />
                                             <geom name="left_arm_link6_collision" type="mesh" mesh="left_arm_link6_collision_link6_left_collision_01" class="collision" />
                                             <geom name="left_arm_link6_visual" type="mesh" mesh="left_arm_link6_link6_left" material="mtl_meshes_meshes_visual_left_arm_link6_left_M_arm_link6_glacier_white" class="visual" />
                                             <body name="left_arm_link7" quat="0.7071 0.7071 0 0">
                                               <inertial pos="-0.05751 -0.00684 0.011869999999999999" mass="0.8" diaginertia="0.00117613 0.00423935 0.00417642" />
-                                              <joint name="left_arm_joint7" type="hinge" range="-1.538202778 1.538202778" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                              <joint name="left_arm_joint7" type="hinge" range="-1.538202778 1.538202778" axis="0 0 1" stiffness="0.0" armature="0.0775" damping="0.1" frictionloss="0.1" />
                                               <geom name="left_arm_link7_collision_0" type="mesh" mesh="left_arm_link7_collision_link7_left_collision_01" class="collision" />
                                               <geom name="left_arm_link7_collision_1" type="mesh" mesh="left_arm_link7_collision_link7_left_collision_02" class="collision" />
                                               <geom name="left_arm_link7_collision_2" type="mesh" mesh="left_arm_link7_collision_link7_left_collision_03" class="collision" />
@@ -257,7 +257,7 @@
                                 <inertial pos="0.0 0.0 -0.10506" mass="0.92" diaginertia="0.01075595 0.01077842 0.0007042000000000001" />
                                 <body name="right_arm_link1" quat="0.9659 0 0 -0.2588">
                                   <inertial pos="0.0 -0.0009699999999999999 -0.015390000000000001" mass="1.6" diaginertia="0.00332981 0.00339121 0.0016524" />
-                                  <joint name="right_arm_joint1" type="hinge" range="-3.00432619 3.00432619" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                  <joint name="right_arm_joint1" type="hinge" range="-3.00432619 3.00432619" axis="0 0 1" stiffness="0.0" armature="0.6331" damping="0.4" frictionloss="0.4" />
                                   <geom name="right_arm_link1_collision_0" type="mesh" mesh="right_arm_link1_collision_link1_right_collision_01" class="collision" />
                                   <geom name="right_arm_link1_collision_1" type="mesh" mesh="right_arm_link1_collision_link1_right_collision_02" class="collision" />
                                   <geom name="right_arm_link1_collision_2" type="mesh" mesh="right_arm_link1_collision_link1_right_collision_03" class="collision" />
@@ -265,28 +265,28 @@
                                   <geom name="right_arm_link1_visual" type="mesh" mesh="right_arm_link1_link1_right" material="mtl_meshes_meshes_visual_right_arm_link1_right_M_arm_link1" class="visual" />
                                   <body name="right_arm_link2" quat="0 0 -0.7071 0.7071">
                                     <inertial pos="0.0 -0.09558 0.010150000000000001" mass="1.43" diaginertia="0.01937881 0.0015791400000000001 0.018951810000000003" />
-                                    <joint name="right_arm_joint2" type="hinge" range="-1.608062789 1.608062789" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                    <joint name="right_arm_joint2" type="hinge" range="-1.608062789 1.608062789" axis="0 0 1" stiffness="0.0" armature="0.6331" damping="0.4" frictionloss="0.4" />
                                     <geom name="right_arm_link2_collision_0" type="mesh" mesh="right_arm_link2_collision_link2_right_collision_01" class="collision" />
                                     <geom name="right_arm_link2_collision_1" type="mesh" mesh="right_arm_link2_collision_link2_right_collision_02" class="collision" />
                                     <geom name="right_arm_link2_collision_2" type="mesh" mesh="right_arm_link2_collision_link2_right_collision_03" class="collision" />
                                     <geom name="right_arm_link2_visual" type="mesh" mesh="right_arm_link2_link2_right" material="mtl_meshes_meshes_visual_right_arm_link2_right_M_arm_link2_right_glacier_white_001" class="visual" />
                                     <body name="right_arm_link3" pos="0 -0.35 0" quat="0.3536 0.3536 0.6124 -0.6124">
                                       <inertial pos="0.0 -0.00088 -0.04936" mass="1.43" diaginertia="0.01187457 0.01178759 0.0013715" />
-                                      <joint name="right_arm_joint3" type="hinge" range="-2.916972222 2.916972222" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                      <joint name="right_arm_joint3" type="hinge" range="-2.916972222 2.916972222" axis="0 0 1" stiffness="0.0" armature="0.1655" damping="0.2" frictionloss="0.2" />
                                       <geom name="right_arm_link3_collision_0" type="mesh" mesh="right_arm_link3_collision_link3_right_collision_01" class="collision" />
                                       <geom name="right_arm_link3_collision_1" type="mesh" mesh="right_arm_link3_collision_link3_right_collision_02" class="collision" />
                                       <geom name="right_arm_link3_collision_2" type="mesh" mesh="right_arm_link3_collision_link3_right_collision_03" class="collision" />
                                       <geom name="right_arm_link3_visual" type="mesh" mesh="right_arm_link3_link3_right" material="mtl_meshes_meshes_visual_right_arm_link3_right_M_arm_link3_metal_aluminum" class="visual" />
                                       <body name="right_arm_link4" quat="0 0 -0.7071 0.7071">
                                         <inertial pos="0.0 -0.05614 0.019170000000000003" mass="1.1" diaginertia="0.00701388 0.00161854 0.0065011999999999995" />
-                                        <joint name="right_arm_joint4" type="hinge" range="-1.869862177 2.5679938779914946" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                        <joint name="right_arm_joint4" type="hinge" range="-1.869862177 2.5679938779914946" axis="0 0 1" stiffness="0.0" armature="0.1655" damping="0.2" frictionloss="0.2" />
                                         <geom name="right_arm_link4_collision_0" type="mesh" mesh="right_arm_link4_collision_link4_right_collision_01" class="collision" />
                                         <geom name="right_arm_link4_collision_1" type="mesh" mesh="right_arm_link4_collision_link4_right_collision_02" class="collision" />
                                         <geom type="mesh" class="visual" name="right_arm_link4_visual_0" mesh="right_arm_link4_link4_right_0" material="mtl_meshes_meshes_visual_right_arm_link4_right_M_arm_link4_glacier_white" />
                                         <geom type="mesh" class="visual" name="right_arm_link4_visual_1" mesh="right_arm_link4_link4_right_1" material="mtl_meshes_meshes_visual_right_arm_link4_right_M_arm_link4_metal_aluminum" />
                                         <body name="right_arm_link5" pos="0 -0.36 0" quat="0 0 -0.7071 0.7071">
                                           <inertial pos="0.00044 0.0016899999999999999 -0.13306" mass="1.15" diaginertia="0.025809930000000002 0.02530313 0.00115848" />
-                                          <joint name="right_arm_joint5" type="hinge" range="-2.916972222 2.916972222" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                          <joint name="right_arm_joint5" type="hinge" range="-2.916972222 2.916972222" axis="0 0 1" stiffness="0.0" armature="0.0775" damping="0.1" frictionloss="0.1" />
                                           <geom name="right_arm_link5_collision_0" type="mesh" mesh="right_arm_link5_collision_link5_right_collision_01" class="collision" />
                                           <geom name="right_arm_link5_collision_1" type="mesh" mesh="right_arm_link5_collision_link5_right_collision_02" class="collision" />
                                           <geom name="right_arm_link5_collision_2" type="mesh" mesh="right_arm_link5_collision_link5_right_collision_03" class="collision" />
@@ -296,12 +296,12 @@
                                           <geom name="right_arm_link5_visual" type="mesh" mesh="right_arm_link5_link5_right" material="mtl_meshes_meshes_visual_right_arm_link5_right_M_gltf_arm_link5_glacier_white" class="visual" />
                                           <body name="right_arm_link6" quat="0.5 0.5 0.5 -0.5">
                                             <inertial pos="-0.00088 0.0072699999999999996 -0.00011999999999999999" mass="0.47" diaginertia="0.00027557 0.00028977999999999995 0.00029684" />
-                                            <joint name="right_arm_joint6" type="hinge" range="-0.7353981633974483 0.8226646259971648" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                            <joint name="right_arm_joint6" type="hinge" range="-0.7353981633974483 0.8226646259971648" axis="0 0 1" stiffness="0.0" armature="0.0775" damping="0.1" frictionloss="0.1" />
                                             <geom name="right_arm_link6_collision" type="mesh" mesh="right_arm_link6_collision_link6_right_collision_01" class="collision" />
                                             <geom name="right_arm_link6_visual" type="mesh" mesh="right_arm_link6_link6_right" material="mtl_meshes_meshes_visual_right_arm_link6_right_M_arm_link6_glacier_white" class="visual" />
                                             <body name="right_arm_link7" quat="0.7071 -0.7071 0 0">
                                               <inertial pos="-0.05751 0.00684 0.011869999999999999" mass="0.8" diaginertia="0.00117613 0.00423935 0.00417642" />
-                                              <joint name="right_arm_joint7" type="hinge" range="-1.538202778 1.538202778" axis="0 0 1" stiffness="0.05" armature="0.1" damping="0.5" frictionloss="0.5" />
+                                              <joint name="right_arm_joint7" type="hinge" range="-1.538202778 1.538202778" axis="0 0 1" stiffness="0.0" armature="0.0775" damping="0.1" frictionloss="0.1" />
                                               <geom name="right_arm_link7_collision_0" type="mesh" mesh="right_arm_link7_collision_link7_right_collision_01" class="collision" />
                                               <geom name="right_arm_link7_collision_1" type="mesh" mesh="right_arm_link7_collision_link7_right_collision_02" class="collision" />
                                               <geom name="right_arm_link7_collision_2" type="mesh" mesh="right_arm_link7_collision_link7_right_collision_03" class="collision" />
@@ -714,21 +714,21 @@
     <position name="leg_joint5" joint="leg_joint5" kp="1600.0" kv="160.0" ctrlrange="-0.1645 0.1645" forcerange="-51.0 51.0" />
     <position name="head_joint1" joint="head_joint1" kp="340.0" kv="34.0" ctrlrange="-1.5208 1.5208" forcerange="-10.0 10.0" />
     <position name="head_joint2" joint="head_joint2" kp="340.0" kv="34.0" ctrlrange="-0.2143461 0.4935988" forcerange="-10.0 10.0" />
-    <position name="left_arm_joint1" joint="left_arm_joint1" kp="5000.0" kv="500.0" ctrlrange="-3.00432619 3.00432619" forcerange="-180.0 180.0" />
-    <position name="left_arm_joint2" joint="left_arm_joint2" kp="5000.0" kv="500.0" ctrlrange="-1.608062789 1.608062789" forcerange="-180.0 180.0" />
-    <position name="left_arm_joint3" joint="left_arm_joint3" kp="3000.0" kv="300.0" ctrlrange="-2.916972222 2.916972222" forcerange="-60.0 60.0" />
-    <position name="left_arm_joint4" joint="left_arm_joint4" kp="3000.0" kv="300.0" ctrlrange="-2.5679938779914946 1.869862177" forcerange="-60.0 60.0" />
-    <position name="left_arm_joint5" joint="left_arm_joint5" kp="3000.0" kv="300.0" ctrlrange="-2.916972222 2.916972222" forcerange="-30.0 30.0" />
-    <position name="left_arm_joint6" joint="left_arm_joint6" kp="1000.0" kv="100.0" ctrlrange="-0.8226646259971648 0.7353981633974483" forcerange="-30.0 30.0" />
-    <position name="left_arm_joint7" joint="left_arm_joint7" kp="1000.0" kv="100.0" ctrlrange="-1.538202778 1.538202778" forcerange="-30.0 30.0" />
+    <position name="left_arm_joint1" joint="left_arm_joint1" kp="5000.0" kv="135.0" ctrlrange="-3.00432619 3.00432619" forcerange="-180.0 180.0" />
+    <position name="left_arm_joint2" joint="left_arm_joint2" kp="5000.0" kv="135.0" ctrlrange="-1.608062789 1.608062789" forcerange="-180.0 180.0" />
+    <position name="left_arm_joint3" joint="left_arm_joint3" kp="3400.0" kv="88.0" ctrlrange="-2.916972222 2.916972222" forcerange="-60.0 60.0" />
+    <position name="left_arm_joint4" joint="left_arm_joint4" kp="3400.0" kv="88.0" ctrlrange="-2.5679938779914946 1.869862177" forcerange="-60.0 60.0" />
+    <position name="left_arm_joint5" joint="left_arm_joint5" kp="1400.0" kv="36.0" ctrlrange="-2.916972222 2.916972222" forcerange="-30.0 30.0" />
+    <position name="left_arm_joint6" joint="left_arm_joint6" kp="1400.0" kv="36.0" ctrlrange="-0.8226646259971648 0.7353981633974483" forcerange="-30.0 30.0" />
+    <position name="left_arm_joint7" joint="left_arm_joint7" kp="1400.0" kv="36.0" ctrlrange="-1.538202778 1.538202778" forcerange="-30.0 30.0" />
     <position name="left_gripper_joint" joint="left_gripper_joint" kp="200.0" kv="0.35" ctrlrange="0.0 1.703" forcerange="-3.825 3.825" />
-    <position name="right_arm_joint1" joint="right_arm_joint1" kp="5000.0" kv="500.0" ctrlrange="-3.00432619 3.00432619" forcerange="-180.0 180.0" />
-    <position name="right_arm_joint2" joint="right_arm_joint2" kp="5000.0" kv="500.0" ctrlrange="-1.608062789 1.608062789" forcerange="-180.0 180.0" />
-    <position name="right_arm_joint3" joint="right_arm_joint3" kp="3000.0" kv="300.0" ctrlrange="-2.916972222 2.916972222" forcerange="-60.0 60.0" />
-    <position name="right_arm_joint4" joint="right_arm_joint4" kp="3000.0" kv="300.0" ctrlrange="-1.869862177 2.5679938779914946" forcerange="-60.0 60.0" />
-    <position name="right_arm_joint5" joint="right_arm_joint5" kp="3000.0" kv="300.0" ctrlrange="-2.916972222 2.916972222" forcerange="-30.0 30.0" />
-    <position name="right_arm_joint6" joint="right_arm_joint6" kp="1000.0" kv="100.0" ctrlrange="-0.7353981633974483 0.8226646259971648" forcerange="-30.0 30.0" />
-    <position name="right_arm_joint7" joint="right_arm_joint7" kp="1000.0" kv="100.0" ctrlrange="-1.538202778 1.538202778" forcerange="-30.0 30.0" />
+    <position name="right_arm_joint1" joint="right_arm_joint1" kp="5000.0" kv="135.0" ctrlrange="-3.00432619 3.00432619" forcerange="-180.0 180.0" />
+    <position name="right_arm_joint2" joint="right_arm_joint2" kp="5000.0" kv="135.0" ctrlrange="-1.608062789 1.608062789" forcerange="-180.0 180.0" />
+    <position name="right_arm_joint3" joint="right_arm_joint3" kp="3400.0" kv="88.0" ctrlrange="-2.916972222 2.916972222" forcerange="-60.0 60.0" />
+    <position name="right_arm_joint4" joint="right_arm_joint4" kp="3400.0" kv="88.0" ctrlrange="-1.869862177 2.5679938779914946" forcerange="-60.0 60.0" />
+    <position name="right_arm_joint5" joint="right_arm_joint5" kp="1400.0" kv="36.0" ctrlrange="-2.916972222 2.916972222" forcerange="-30.0 30.0" />
+    <position name="right_arm_joint6" joint="right_arm_joint6" kp="1400.0" kv="36.0" ctrlrange="-0.7353981633974483 0.8226646259971648" forcerange="-30.0 30.0" />
+    <position name="right_arm_joint7" joint="right_arm_joint7" kp="1400.0" kv="36.0" ctrlrange="-1.538202778 1.538202778" forcerange="-30.0 30.0" />
     <position name="right_gripper_joint" joint="right_gripper_joint" kp="200.0" kv="0.35" ctrlrange="0.0 1.703" forcerange="-3.825 3.825" />
     <velocity name="base_x_joint" joint="base_x_joint" ctrllimited="true" kv="1000000.0" ctrlrange="-1.0 1.0" forcelimited="false" />
     <velocity name="base_y_joint" joint="base_y_joint" ctrllimited="true" kv="1000000.0" ctrlrange="-1.0 1.0" forcelimited="false" />
