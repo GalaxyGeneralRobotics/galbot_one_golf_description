@@ -53,10 +53,10 @@ over "galbot_one_golf"
         prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
     )
     {
-        point3f physics:centerOfMass = (0.22308, 0.00065, -0.03018)
-        float3 physics:diagonalInertia = (0.06160077, 1.6995474, 1.6880772)
+        point3f physics:centerOfMass = (0.23002, 0.00087, -0.00561)
+        float3 physics:diagonalInertia = (0.06217471, 0.8314149, 0.8429971)
         float physics:mass = 17.206
-        quatf physics:principalAxes = (0.99901456, 0.022034489, 0.03848322, -0.0019094485)
+        quatf physics:principalAxes = (0.7071794, 0.7070312, 0.0018427249, -0.00089950627)
         rel physics:simulationOwner
     }
 
@@ -2016,10 +2016,10 @@ over "galbot_one_golf"
         prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
     )
     {
-        point3f physics:centerOfMass = (0.1798, 0.00017, 0.04174)
-        float3 physics:diagonalInertia = (0.07188554, 0.4951154, 0.44550774)
+        point3f physics:centerOfMass = (0.1972, 0.00025, 0.0355)
+        float3 physics:diagonalInertia = (0.05159032, 0.10768263, 0.14336318)
         float physics:mass = 7.611
-        quatf physics:principalAxes = (0.9972176, 0.0012314563, 0.07453524, -0.0002492611)
+        quatf physics:principalAxes = (0.7077636, 0.70643, -0.0040865717, 0.0032582483)
         rel physics:simulationOwner
     }
 
@@ -2027,10 +2027,10 @@ over "galbot_one_golf"
         prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
     )
     {
-        point3f physics:centerOfMass = (0.0001, 0.00931, -0.02092)
-        float3 physics:diagonalInertia = (0.01939826, 0.01757561, 0.013845248)
-        float physics:mass = 4.5
-        quatf physics:principalAxes = (0.9999819, 0.0022966648, -0.0025360116, 0.0049624545)
+        point3f physics:centerOfMass = (0.00003, 0.00567, -0.02501)
+        float3 physics:diagonalInertia = (0.012806713, 0.016289597, 0.0168916)
+        float physics:mass = 4.55
+        quatf physics:principalAxes = (0.70502585, -0.066682406, -0.70349306, 0.059912413)
         rel physics:simulationOwner
     }
 
@@ -2038,10 +2038,10 @@ over "galbot_one_golf"
         prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
     )
     {
-        point3f physics:centerOfMass = (0.00008, -0.02006, -0.04905)
-        float3 physics:diagonalInertia = (0.034510203, 0.03295842, 0.011608709)
-        float physics:mass = 5.05
-        quatf physics:principalAxes = (0.9999441, 0.010186032, -0.00048362234, 0.0028166722)
+        point3f physics:centerOfMass = (0.0001, -0.01602, -0.06202)
+        float3 physics:diagonalInertia = (0.0037406401, 0.013822622, 0.014093919)
+        float physics:mass = 4.944
+        quatf physics:principalAxes = (0.5845134, -0.39877582, -0.43272012, -0.5586369)
         rel physics:simulationOwner
     }
 
@@ -2049,10 +2049,10 @@ over "galbot_one_golf"
         prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
     )
     {
-        point3f physics:centerOfMass = (0.003505397, 0.12573826, 0.0059601087)
-        float3 physics:diagonalInertia = (0.17312759, 0.09571751, 0.21500336)
-        float physics:mass = 10.339999
-        quatf physics:principalAxes = (0.9988404, -0.035802342, 0.024795502, 0.020527998)
+        point3f physics:centerOfMass = (0.0035037596, 0.12846792, 0.0042714933)
+        float3 physics:diagonalInertia = (0.09019455, 0.16223809, 0.20828097)
+        float physics:mass = 10.4099
+        quatf physics:principalAxes = (0.0021790382, 0.6898043, 0.72329926, -0.03167751)
         rel physics:simulationOwner
     }
 
@@ -2060,10 +2060,10 @@ over "galbot_one_golf"
         prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
     )
     {
-        point3f physics:centerOfMass = (0.00001, 0.00189, -0.04337)
-        float3 physics:diagonalInertia = (0.006900332, 0.006832987, 0.0011696569)
-        float physics:mass = 1.5695
-        quatf physics:principalAxes = (0.99993527, 0.00088786636, -0.00028320513, 0.011345194)
+        point3f physics:centerOfMass = (0.00001, 0.00126, -0.04317)
+        float3 physics:diagonalInertia = (0.0014059002, 0.0047693024, 0.0048452374)
+        float physics:mass = 1.5712
+        quatf physics:principalAxes = (0.70717216, -0.004169453, -0.706844, 0.01617862)
         rel physics:simulationOwner
     }
 
@@ -2071,10 +2071,10 @@ over "galbot_one_golf"
         prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
     )
     {
-        point3f physics:centerOfMass = (0.03563, -0.03998, 0.00678)
-        float3 physics:diagonalInertia = (0.0051636603, 0.002553788, 0.0055308025)
-        float physics:mass = 0.81
-        quatf physics:principalAxes = (0.9332762, -0.0044530425, 0.010114539, 0.35898945)
+        point3f physics:centerOfMass = (0.0283, -0.0462, 0.0028)
+        float3 physics:diagonalInertia = (0.0016874009, 0.0019514507, 0.0021297983)
+        float physics:mass = 0.8413
+        quatf physics:principalAxes = (0.9416379, 0.18914081, 0.053626098, 0.2732546)
         rel physics:simulationOwner
     }
 
@@ -2083,9 +2083,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0, 0.00097, -0.01539)
-        float3 physics:diagonalInertia = (0.0033244812, 0.003397048, 0.0016518907)
+        float3 physics:diagonalInertia = (0.0016518907, 0.0033244812, 0.0033970482)
         float physics:mass = 1.6
-        quatf physics:principalAxes = (0.9905651, 0.008487491, 0.0010617573, -0.13677576)
+        quatf physics:principalAxes = (-0.43166927, 0.55995756, 0.42212003, 0.56738335)
         rel physics:simulationOwner
     }
 
@@ -2094,9 +2094,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0, 0.09558, 0.01015)
-        float3 physics:diagonalInertia = (0.019378807, 0.0015769339, 0.018954016)
+        float3 physics:diagonalInertia = (0.0015769339, 0.018954016, 0.01937881)
         float physics:mass = 1.43
-        quatf physics:principalAxes = (0.99998415, -0.0056337276, -0.00014385562, 0.0000063888697)
+        quatf physics:principalAxes = (0.50287765, 0.49710009, 0.5027402, 0.49725032)
         rel physics:simulationOwner
     }
 
@@ -2105,9 +2105,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0, 0.00088, -0.04936)
-        float3 physics:diagonalInertia = (0.0118745705, 0.01178856, 0.0013705307)
-        float physics:mass = 1.43
-        quatf physics:principalAxes = (0.99998796, 0.0048226505, -0.000044822023, 0.000919403)
+        float3 physics:diagonalInertia = (0.0013705307, 0.011788559, 0.0118745705)
+        float physics:mass = 1.428515
+        quatf physics:principalAxes = (-0.70706654, -0.004060237, 0.70712996, 0.0027600203)
         rel physics:simulationOwner
     }
 
@@ -2116,9 +2116,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0, 0.05614, 0.01917)
-        float3 physics:diagonalInertia = (0.007013883, 0.0015950552, 0.0065246816)
-        float physics:mass = 1.1
-        quatf physics:principalAxes = (0.9994029, -0.03453139, -0.0012038789, 0.000063678235)
+        float3 physics:diagonalInertia = (0.0015950552, 0.006524682, 0.007013883)
+        float physics:mass = 1.1016263
+        quatf physics:principalAxes = (0.51753724, 0.48180196, 0.51639706, 0.48306954)
         rel physics:simulationOwner
     }
 
@@ -2127,9 +2127,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0.00044, 0.00169, -0.13306)
-        float3 physics:diagonalInertia = (0.025810873, 0.02530413, 0.0011565388)
-        float physics:mass = 1.15
-        quatf physics:principalAxes = (0.99978936, 0.0043097306, -0.0012198159, 0.02003012)
+        float3 physics:diagonalInertia = (0.0011565388, 0.025304131, 0.02581087)
+        float physics:mass = 1.1537286
+        quatf physics:principalAxes = (-0.7060953, -0.017211003, 0.70782036, -0.011116124)
         rel physics:simulationOwner
     }
 
@@ -2138,9 +2138,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (-0.00088, -0.00727, -0.00012)
-        float3 physics:diagonalInertia = (0.0002754468, 0.0002891316, 0.0002976116)
-        float physics:mass = 0.47
-        quatf physics:principalAxes = (0.98897994, -0.14308754, 0.034078717, -0.016831893)
+        float3 physics:diagonalInertia = (0.00027543912, 0.00028913244, 0.00029761845)
+        float physics:mass = 0.47459427
+        quatf physics:principalAxes = (0.9889127, -0.14323148, 0.035023626, -0.017599046)
         rel physics:simulationOwner
     }
 
@@ -2148,10 +2148,10 @@ over "galbot_one_golf"
         prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
     )
     {
-        point3f physics:centerOfMass = (-0.06580216, -0.009099896, 0.010011191)
-        float3 physics:diagonalInertia = (0.0013876669, 0.004989196, 0.005017823)
-        float physics:mass = 0.9420272
-        quatf physics:principalAxes = (0.9899645, 0.12952527, 0.0051432396, -0.05627614)
+        point3f physics:centerOfMass = (-0.066521265, -0.0035488042, 0.01071499)
+        float3 physics:diagonalInertia = (0.0010557843, 0.0043506464, 0.004552009)
+        float physics:mass = 0.8462303
+        quatf physics:principalAxes = (0.7705141, 0.6373258, 0.006581719, -0.008974258)
         rel physics:simulationOwner
     }
 
@@ -2226,9 +2226,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0, -0.00097, -0.01539)
-        float3 physics:diagonalInertia = (0.0033244812, 0.003397048, 0.0016518907)
+        float3 physics:diagonalInertia = (0.0016518907, 0.0033244812, 0.0033970482)
         float physics:mass = 1.6
-        quatf physics:principalAxes = (0.9905651, 0.008487491, 0.0010617573, -0.13677576)
+        quatf physics:principalAxes = (-0.43166927, 0.55995756, 0.42212003, 0.56738335)
         rel physics:simulationOwner
     }
 
@@ -2237,9 +2237,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0, -0.09558, 0.01015)
-        float3 physics:diagonalInertia = (0.019378807, 0.0015769339, 0.018954016)
+        float3 physics:diagonalInertia = (0.0015769339, 0.018954016, 0.01937881)
         float physics:mass = 1.43
-        quatf physics:principalAxes = (0.99998415, -0.0056337276, -0.00014385562, 0.0000063888697)
+        quatf physics:principalAxes = (0.50287765, 0.49710009, 0.5027402, 0.49725032)
         rel physics:simulationOwner
     }
 
@@ -2248,9 +2248,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0, -0.00088, -0.04936)
-        float3 physics:diagonalInertia = (0.0118745705, 0.01178856, 0.0013705307)
-        float physics:mass = 1.43
-        quatf physics:principalAxes = (0.99998796, 0.0048226505, -0.000044822023, 0.000919403)
+        float3 physics:diagonalInertia = (0.0013705307, 0.011788559, 0.0118745705)
+        float physics:mass = 1.428515
+        quatf physics:principalAxes = (-0.70706654, -0.004060237, 0.70712996, 0.0027600203)
         rel physics:simulationOwner
     }
 
@@ -2259,9 +2259,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0, -0.05614, 0.01917)
-        float3 physics:diagonalInertia = (0.007013883, 0.0015950552, 0.0065246816)
-        float physics:mass = 1.1
-        quatf physics:principalAxes = (0.9994029, -0.03453139, -0.0012038789, 0.000063678235)
+        float3 physics:diagonalInertia = (0.0015950552, 0.006524682, 0.007013883)
+        float physics:mass = 1.1016263
+        quatf physics:principalAxes = (0.51753724, 0.48180196, 0.51639706, 0.48306954)
         rel physics:simulationOwner
     }
 
@@ -2270,9 +2270,9 @@ over "galbot_one_golf"
     )
     {
         point3f physics:centerOfMass = (0.00044, 0.00169, -0.13306)
-        float3 physics:diagonalInertia = (0.025810873, 0.02530413, 0.0011565388)
-        float physics:mass = 1.15
-        quatf physics:principalAxes = (0.99978936, 0.0043097306, -0.0012198159, 0.02003012)
+        float3 physics:diagonalInertia = (0.0011565388, 0.025304131, 0.02581087)
+        float physics:mass = 1.1537286
+        quatf physics:principalAxes = (-0.7060953, -0.017211003, 0.70782036, -0.011116124)
         rel physics:simulationOwner
     }
 
@@ -2282,8 +2282,8 @@ over "galbot_one_golf"
     {
         point3f physics:centerOfMass = (-0.00088, 0.00727, -0.00012)
         float3 physics:diagonalInertia = (0.0002754468, 0.0002891316, 0.0002976116)
-        float physics:mass = 0.47
-        quatf physics:principalAxes = (0.98897994, -0.14308754, 0.034078717, -0.016831893)
+        float physics:mass = 0.4745934
+        quatf physics:principalAxes = (0.9889799, -0.14308769, 0.034078687, -0.016831938)
         rel physics:simulationOwner
     }
 
@@ -2291,10 +2291,10 @@ over "galbot_one_golf"
         prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
     )
     {
-        point3f physics:centerOfMass = (-0.06580216, 0.0025176033, 0.010011191)
-        float3 physics:diagonalInertia = (0.001476735, 0.0049668145, 0.005095209)
-        float physics:mass = 0.9420272
-        quatf physics:principalAxes = (0.99183655, 0.11912681, 0.0073723434, -0.04488616)
+        point3f physics:centerOfMass = (-0.06626666, -0.0036708328, 0.010917976)
+        float3 physics:diagonalInertia = (0.0010681298, 0.0043418007, 0.0045553762)
+        float physics:mass = 0.84795165
+        quatf physics:principalAxes = (0.76741594, 0.6410515, 0.0072195167, -0.008584773)
         rel physics:simulationOwner
     }
 
