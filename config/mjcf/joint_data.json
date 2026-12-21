@@ -501,19 +501,19 @@
       }
     },
     "wheel1_joint": {
-      "frictionloss": 0.02,
-      "armature": 0.01,
-      "damping": 0.1,
+      "frictionloss": 0.35,
+      "armature": 0.05,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "velocity",
         "forcerange": [
-          -120,
-          120
+          -17,
+          17
         ],
-        "kv": 50,
+        "kv": 80,
         "ctrlrange": [
-          -25,
-          25
+          -42.93509959906051,
+          42.93509959906051
         ]
       },
       "sensors": {
@@ -521,19 +521,19 @@
       }
     },
     "wheel2_joint": {
-      "frictionloss": 0.02,
-      "armature": 0.01,
-      "damping": 0.1,
+      "frictionloss": 0.35,
+      "armature": 0.05,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "velocity",
         "forcerange": [
-          -120,
-          120
+          -17,
+          17
         ],
-        "kv": 50,
+        "kv": 80,
         "ctrlrange": [
-          -25,
-          25
+          -42.93509959906051,
+          42.93509959906051
         ]
       },
       "sensors": {
@@ -541,19 +541,19 @@
       }
     },
     "wheel3_joint": {
-      "frictionloss": 0.02,
-      "armature": 0.01,
-      "damping": 0.1,
+      "frictionloss": 0.35,
+      "armature": 0.05,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "velocity",
         "forcerange": [
-          -120,
-          120
+          -17,
+          17
         ],
-        "kv": 50,
+        "kv": 80,
         "ctrlrange": [
-          -25,
-          25
+          -42.93509959906051,
+          42.93509959906051
         ]
       },
       "sensors": {
@@ -561,19 +561,19 @@
       }
     },
     "wheel4_joint": {
-      "frictionloss": 0.02,
-      "armature": 0.01,
-      "damping": 0.1,
+      "frictionloss": 0.35,
+      "armature": 0.05,
+      "damping": 0.4,
       "actuator": {
         "actuator_type": "velocity",
         "forcerange": [
-          -120,
-          120
+          -17,
+          17
         ],
-        "kv": 50,
+        "kv": 80,
         "ctrlrange": [
-          -25,
-          25
+          -42.93509959906051,
+          42.93509959906051
         ]
       },
       "sensors": {

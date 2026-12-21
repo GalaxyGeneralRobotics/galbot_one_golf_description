@@ -425,7 +425,7 @@
           </body>
           <body name="wheel_1" pos="0.176493 0.176493 0.071834" quat="0.3827 0 0 -0.9239">
             <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.306" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
-            <joint name="wheel1_joint" type="hinge" axis="1 0 0" armature="0.01" damping="0.1" frictionloss="0.02" />
+            <joint name="wheel1_joint" type="hinge" axis="1 0 0" armature="0.05" damping="0.4" frictionloss="0.35" />
             <geom type="mesh" class="visual" name="wheel_1_visual_0" mesh="wheel_1_omniwheel_10_0" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_subwheel" />
             <geom type="mesh" class="visual" name="wheel_1_visual_1" mesh="wheel_1_omniwheel_10_1" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_silver_003" />
             <geom type="mesh" class="visual" name="wheel_1_visual_2" mesh="wheel_1_omniwheel_10_2" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_black_003" />
@@ -482,7 +482,7 @@
           </body>
           <body name="wheel_2" pos="-0.176493 0.176493 0.071834" quat="0.9239 0 0 -0.3827">
             <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.306" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
-            <joint name="wheel2_joint" type="hinge" axis="1 0 0" armature="0.01" damping="0.1" frictionloss="0.02" />
+            <joint name="wheel2_joint" type="hinge" axis="1 0 0" armature="0.05" damping="0.4" frictionloss="0.35" />
             <geom type="mesh" class="visual" name="wheel_2_visual_0" mesh="wheel_1_omniwheel_10_0" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_subwheel" />
             <geom type="mesh" class="visual" name="wheel_2_visual_1" mesh="wheel_1_omniwheel_10_1" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_silver_003" />
             <geom type="mesh" class="visual" name="wheel_2_visual_2" mesh="wheel_1_omniwheel_10_2" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_black_003" />
@@ -539,7 +539,7 @@
           </body>
           <body name="wheel_3" pos="-0.176493 -0.176493 0.071834" quat="0.9239 0 0 0.3827">
             <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.306" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
-            <joint name="wheel3_joint" type="hinge" axis="1 0 0" armature="0.01" damping="0.1" frictionloss="0.02" />
+            <joint name="wheel3_joint" type="hinge" axis="1 0 0" armature="0.05" damping="0.4" frictionloss="0.35" />
             <geom type="mesh" class="visual" name="wheel_3_visual_0" mesh="wheel_1_omniwheel_10_0" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_subwheel" />
             <geom type="mesh" class="visual" name="wheel_3_visual_1" mesh="wheel_1_omniwheel_10_1" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_silver_003" />
             <geom type="mesh" class="visual" name="wheel_3_visual_2" mesh="wheel_1_omniwheel_10_2" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_black_003" />
@@ -596,7 +596,7 @@
           </body>
           <body name="wheel_4" pos="0.176493 -0.176493 0.071834" quat="0.3827 0 0 0.9239">
             <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.306" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
-            <joint name="wheel4_joint" type="hinge" axis="1 0 0" armature="0.01" damping="0.1" frictionloss="0.02" />
+            <joint name="wheel4_joint" type="hinge" axis="1 0 0" armature="0.05" damping="0.4" frictionloss="0.35" />
             <geom type="mesh" class="visual" name="wheel_4_visual_0" mesh="wheel_1_omniwheel_10_0" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_subwheel" />
             <geom type="mesh" class="visual" name="wheel_4_visual_1" mesh="wheel_1_omniwheel_10_1" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_silver_003" />
             <geom type="mesh" class="visual" name="wheel_4_visual_2" mesh="wheel_1_omniwheel_10_2" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_black_003" />
@@ -891,10 +891,10 @@
     <position name="right_arm_joint6" joint="right_arm_joint6" kp="1400.0" kv="36.0" ctrlrange="-0.7353981633974483 0.8226646259971648" forcerange="-30.0 30.0" />
     <position name="right_arm_joint7" joint="right_arm_joint7" kp="1400.0" kv="36.0" ctrlrange="-1.538202778 1.538202778" forcerange="-30.0 30.0" />
     <position name="right_gripper_joint" joint="right_gripper_joint" kp="200.0" kv="0.35" ctrlrange="0.0 1.703" forcerange="-3.825 3.825" />
-    <velocity name="wheel1_joint" joint="wheel1_joint" kv="50.0" ctrlrange="-25.0 25.0" forcerange="-120.0 120.0" />
-    <velocity name="wheel2_joint" joint="wheel2_joint" kv="50.0" ctrlrange="-25.0 25.0" forcerange="-120.0 120.0" />
-    <velocity name="wheel3_joint" joint="wheel3_joint" kv="50.0" ctrlrange="-25.0 25.0" forcerange="-120.0 120.0" />
-    <velocity name="wheel4_joint" joint="wheel4_joint" kv="50.0" ctrlrange="-25.0 25.0" forcerange="-120.0 120.0" />
+    <velocity name="wheel1_joint" joint="wheel1_joint" kv="80" ctrlrange="-42.93509959906051 42.93509959906051" forcerange="-17 17" />
+    <velocity name="wheel2_joint" joint="wheel2_joint" kv="80" ctrlrange="-42.93509959906051 42.93509959906051" forcerange="-17 17" />
+    <velocity name="wheel3_joint" joint="wheel3_joint" kv="80" ctrlrange="-42.93509959906051 42.93509959906051" forcerange="-17 17" />
+    <velocity name="wheel4_joint" joint="wheel4_joint" kv="80" ctrlrange="-42.93509959906051 42.93509959906051" forcerange="-17 17" />
   </actuator>
 
   <sensor>

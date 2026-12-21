@@ -907,11 +907,12 @@ over "galbot_one_golf"
             prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
         )
         {
-            float drive:angular:physics:damping = 1000000
-            float drive:angular:physics:maxForce = 3.4028235e38
+            float drive:angular:physics:damping = 1.3962634
+            float drive:angular:physics:maxForce = 17
             float drive:angular:physics:stiffness = 0
             float drive:angular:physics:targetPosition = 0
-            uniform token drive:angular:physics:type = "acceleration"
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
             custom double isaacmecanumwheel:angle = 90
             custom double isaacmecanumwheel:radius = 0.1
             uniform token physics:axis = "X"
@@ -1184,11 +1185,12 @@ over "galbot_one_golf"
             prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
         )
         {
-            float drive:angular:physics:damping = 1000000
-            float drive:angular:physics:maxForce = 3.4028235e38
+            float drive:angular:physics:damping = 1.3962634
+            float drive:angular:physics:maxForce = 17
             float drive:angular:physics:stiffness = 0
             float drive:angular:physics:targetPosition = 0
-            uniform token drive:angular:physics:type = "acceleration"
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
             custom double isaacmecanumwheel:angle = 90
             custom double isaacmecanumwheel:radius = 0.1
             uniform token physics:axis = "X"
@@ -1461,11 +1463,12 @@ over "galbot_one_golf"
             prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
         )
         {
-            float drive:angular:physics:damping = 1000000
-            float drive:angular:physics:maxForce = 3.4028235e38
+            float drive:angular:physics:damping = 1.3962634
+            float drive:angular:physics:maxForce = 17
             float drive:angular:physics:stiffness = 0
             float drive:angular:physics:targetPosition = 0
-            uniform token drive:angular:physics:type = "acceleration"
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
             custom double isaacmecanumwheel:angle = 90
             custom double isaacmecanumwheel:radius = 0.1
             uniform token physics:axis = "X"
@@ -1738,11 +1741,12 @@ over "galbot_one_golf"
             prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
         )
         {
-            float drive:angular:physics:damping = 1000000
-            float drive:angular:physics:maxForce = 3.4028235e38
+            float drive:angular:physics:damping = 1.3962634
+            float drive:angular:physics:maxForce = 17
             float drive:angular:physics:stiffness = 0
             float drive:angular:physics:targetPosition = 0
-            uniform token drive:angular:physics:type = "acceleration"
+            float drive:angular:physics:targetVelocity = 0
+            uniform token drive:angular:physics:type = "force"
             custom double isaacmecanumwheel:angle = 90
             custom double isaacmecanumwheel:radius = 0.1
             uniform token physics:axis = "X"

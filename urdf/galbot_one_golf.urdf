@@ -1113,24 +1113,28 @@
     <parent link="omni_chassis_base_link"/>
     <child link="wheel_1"/>
     <axis xyz="1 0 0"/>
+    <limit effort="17" velocity="42.93509959906051"/>
   </joint>
   <joint name="wheel2_joint" type="continuous">
     <origin rpy="0 0 -0.7853981633974483" xyz="-0.176493 0.176493 0.071834"/>
     <parent link="omni_chassis_base_link"/>
     <child link="wheel_2"/>
     <axis xyz="1 0 0"/>
+    <limit effort="17" velocity="42.93509959906051"/>
   </joint>
   <joint name="wheel3_joint" type="continuous">
     <origin rpy="0 0 0.7853981633974483" xyz="-0.176493 -0.176493 0.071834"/>
     <parent link="omni_chassis_base_link"/>
     <child link="wheel_3"/>
     <axis xyz="1 0 0"/>
+    <limit effort="17" velocity="42.93509959906051"/>
   </joint>
   <joint name="wheel4_joint" type="continuous">
     <origin rpy="0 0 2.356194490192345" xyz="0.176493 -0.176493 0.071834"/>
     <parent link="omni_chassis_base_link"/>
     <child link="wheel_4"/>
     <axis xyz="1 0 0"/>
+    <limit effort="17" velocity="42.93509959906051"/>
   </joint>
   <link name="chassis_lidar">
     <visual>

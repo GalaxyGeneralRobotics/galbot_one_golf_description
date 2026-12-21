@@ -9,6 +9,9 @@
   <xacro:property name="omni_chassis_module_mass" value="30.15"/>
   <xacro:property name="omni_chassis_wheel_count" value="4"/>
 
+  <xacro:property name="wheel_max_effort" value="17"/>
+  <xacro:property name="wheel_max_velocity" value="${410 * 2 * PI / 60}"/>
+
   <xacro:macro name="GalbotChassisV2" params="enable_wheel_joints:='false' enable_passive_wheels:='false'">
     <!-- Robot Base Link -->
     <link name="base_link"/>
@@ -66,6 +69,7 @@
       <child link="wheel_1"/>
       <xacro:if value="${enable_wheel_joints}">
         <axis xyz="1 0 0"/>
+        <limit effort="${wheel_max_effort}" velocity="${wheel_max_velocity}"/>
       </xacro:if>
     </joint>
 
@@ -75,6 +79,7 @@
       <child link="wheel_2"/>
       <xacro:if value="${enable_wheel_joints}">
         <axis xyz="1 0 0"/>
+        <limit effort="${wheel_max_effort}" velocity="${wheel_max_velocity}"/>
       </xacro:if>
     </joint>
 
@@ -84,6 +89,7 @@
       <child link="wheel_3"/>
       <xacro:if value="${enable_wheel_joints}">
         <axis xyz="1 0 0"/>
+        <limit effort="${wheel_max_effort}" velocity="${wheel_max_velocity}"/>
       </xacro:if>
     </joint>
 
@@ -93,6 +99,7 @@
       <child link="wheel_4"/>
       <xacro:if value="${enable_wheel_joints}">
         <axis xyz="1 0 0"/>
+        <limit effort="${wheel_max_effort}" velocity="${wheel_max_velocity}"/>
       </xacro:if>
     </joint>
 

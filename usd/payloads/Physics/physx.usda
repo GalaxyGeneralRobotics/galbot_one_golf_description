@@ -369,7 +369,10 @@ def "galbot_one_golf"
             prepend apiSchemas = ["PhysxJointAPI"]
         )
         {
-            float physxJoint:maxJointVelocity = inf
+            float drive:angular:physics:damping = 1.4032447
+            float drive:angular:physics:targetVelocity = 0
+            float physxJoint:armature = 0.05
+            float physxJoint:maxJointVelocity = 2460
         }
 
         over "wheel_1_passive_0_joint" (
@@ -446,7 +449,10 @@ def "galbot_one_golf"
             prepend apiSchemas = ["PhysxJointAPI"]
         )
         {
-            float physxJoint:maxJointVelocity = inf
+            float drive:angular:physics:damping = 1.4032447
+            float drive:angular:physics:targetVelocity = 0
+            float physxJoint:armature = 0.05
+            float physxJoint:maxJointVelocity = 2460
         }
 
         over "wheel_2_passive_0_joint" (
@@ -523,7 +529,10 @@ def "galbot_one_golf"
             prepend apiSchemas = ["PhysxJointAPI"]
         )
         {
-            float physxJoint:maxJointVelocity = inf
+            float drive:angular:physics:damping = 1.4032447
+            float drive:angular:physics:targetVelocity = 0
+            float physxJoint:armature = 0.05
+            float physxJoint:maxJointVelocity = 2460
         }
 
         over "wheel_3_passive_0_joint" (
@@ -600,7 +609,10 @@ def "galbot_one_golf"
             prepend apiSchemas = ["PhysxJointAPI"]
         )
         {
-            float physxJoint:maxJointVelocity = inf
+            float drive:angular:physics:damping = 1.4032447
+            float drive:angular:physics:targetVelocity = 0
+            float physxJoint:armature = 0.05
+            float physxJoint:maxJointVelocity = 2460
         }
 
         over "wheel_4_passive_0_joint" (
