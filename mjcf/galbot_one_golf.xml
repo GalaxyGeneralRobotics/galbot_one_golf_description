@@ -23,7 +23,7 @@
     <body name="base_link" childclass="robot" pos="0 0 0.034366">
       <body name="base_footprint" pos="0 0 -0.028166" />
         <body name="omni_chassis_base_link">
-          <inertial pos="0.027340944778854 0.008087869667626 0.072854427768648" mass="22.926" diaginertia="0.09495588499632361 0.08031837253490508 0.1019001895297286" />
+          <inertial pos="0.027340944778854 0.008087869667626 0.072854427768648" mass="22.1125" diaginertia="0.09495588499632361 0.08031837253490508 0.1019001895297286" />
           <geom name="omni_chassis_base_link_collision" type="mesh" mesh="omni_chassis_base_link_collision_chassis_collision_01" class="collision" />
           <geom name="omni_chassis_base_link_visual" type="mesh" mesh="omni_chassis_base_link_chassis" material="mtl_meshes_meshes_visual_chassis_chassis_M_chassis" class="visual" />
           <body name="omni_chassis_leg_mount_link" pos="0.134 0 0.1325">
@@ -424,7 +424,7 @@
             </body>
           </body>
           <body name="wheel_1" pos="0.176493 0.176493 0.071834" quat="0.3827 0 0 -0.9239">
-            <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.306" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
+            <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.768" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
             <joint name="wheel1_joint" type="hinge" axis="1 0 0" armature="0.05" damping="0.4" frictionloss="0.35" />
             <geom type="mesh" class="visual" name="wheel_1_visual_0" mesh="wheel_1_omniwheel_10_0" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_subwheel" />
             <geom type="mesh" class="visual" name="wheel_1_visual_1" mesh="wheel_1_omniwheel_10_1" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_silver_003" />
@@ -481,7 +481,7 @@
             </body>
           </body>
           <body name="wheel_2" pos="-0.176493 0.176493 0.071834" quat="0.9239 0 0 -0.3827">
-            <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.306" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
+            <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.768" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
             <joint name="wheel2_joint" type="hinge" axis="1 0 0" armature="0.05" damping="0.4" frictionloss="0.35" />
             <geom type="mesh" class="visual" name="wheel_2_visual_0" mesh="wheel_1_omniwheel_10_0" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_subwheel" />
             <geom type="mesh" class="visual" name="wheel_2_visual_1" mesh="wheel_1_omniwheel_10_1" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_silver_003" />
@@ -538,7 +538,7 @@
             </body>
           </body>
           <body name="wheel_3" pos="-0.176493 -0.176493 0.071834" quat="0.9239 0 0 0.3827">
-            <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.306" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
+            <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.768" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
             <joint name="wheel3_joint" type="hinge" axis="1 0 0" armature="0.05" damping="0.4" frictionloss="0.35" />
             <geom type="mesh" class="visual" name="wheel_3_visual_0" mesh="wheel_1_omniwheel_10_0" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_subwheel" />
             <geom type="mesh" class="visual" name="wheel_3_visual_1" mesh="wheel_1_omniwheel_10_1" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_silver_003" />
@@ -595,7 +595,7 @@
             </body>
           </body>
           <body name="wheel_4" pos="0.176493 -0.176493 0.071834" quat="0.3827 0 0 0.9239">
-            <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.306" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
+            <inertial pos="0.003607774235833767 -1.823936035019323e-07 3.968177595042398e-07" mass="1.768" diaginertia="0.004489066366996529 0.002257285152503005 0.002257285152547911" />
             <joint name="wheel4_joint" type="hinge" axis="1 0 0" armature="0.05" damping="0.4" frictionloss="0.35" />
             <geom type="mesh" class="visual" name="wheel_4_visual_0" mesh="wheel_1_omniwheel_10_0" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_subwheel" />
             <geom type="mesh" class="visual" name="wheel_4_visual_1" mesh="wheel_1_omniwheel_10_1" material="mtl_meshes_meshes_visual_components_omniwheel_10_M_components_omniwheel_10_silver_003" />
@@ -652,6 +652,7 @@
             </body>
           </body>
           <body name="chassis_lidar" pos="0.235 0 0.2144">
+            <inertial pos="0 0 0" mass="0" diaginertia="0 0 0" />
             <geom name="chassis_lidar_collision_0" type="mesh" mesh="chassis_lidar_collision_mid360_collision_01" class="collision" />
             <geom name="chassis_lidar_collision_1" type="mesh" mesh="chassis_lidar_collision_mid360_collision_02" class="collision" />
             <geom type="mesh" class="visual" name="chassis_lidar_visual_0" mesh="chassis_lidar_mid360_0" material="mtl_meshes_meshes_visual_sensors_mid360_mid360_M_mid360_tube" />

@@ -5,8 +5,7 @@
   <xacro:arg name="enable_passive_wheels" default="false"/>
   <xacro:property name="PI" value="3.1415926535897931"/>
   <xacro:include filename="omniwheel_10.xacro"/>
-  <!-- The measured 30.15 kg chassis module includes four complete wheel assemblies. -->
-  <xacro:property name="omni_chassis_module_mass" value="30.15"/>
+  <xacro:property name="omni_chassis_module_mass" value="31.1845"/>
   <xacro:property name="omni_chassis_wheel_count" value="4"/>
 
   <xacro:property name="wheel_max_effort" value="17"/>
@@ -29,7 +28,6 @@
 
     <link name="omni_chassis_base_link">
       <inertial>
-        <!-- Motors and chassis brackets stay here; rotating outputs live on the wheel links. -->
         <origin xyz="0.027340944778854 0.008087869667626 0.072854427768648"/>
         <mass value="${float(omni_chassis_module_mass) - float(omni_chassis_wheel_count) * float(omniwheel_output_mass)}"/>
         <inertia ixx="0.09495588499632361" ixy="0.001252298388256994" ixz="0.0001902740573022943" iyy="0.08031837253490508" iyz="0.00005835914793213606" izz="0.1019001895297286"/>

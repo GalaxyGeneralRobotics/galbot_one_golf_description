@@ -190,9 +190,8 @@
   </joint>
   <link name="omni_chassis_base_link">
     <inertial>
-      <!-- Motors and chassis brackets stay here; rotating outputs live on the wheel links. -->
       <origin xyz="0.027340944778854 0.008087869667626 0.072854427768648"/>
-      <mass value="22.926"/>
+      <mass value="22.1125"/>
       <inertia ixx="0.09495588499632361" ixy="0.001252298388256994" ixz="0.0001902740573022943" iyy="0.08031837253490508" iyz="0.00005835914793213606" izz="0.1019001895297286"/>
     </inertial>
     <visual>
@@ -216,7 +215,7 @@
   <link name="wheel_1">
     <inertial>
       <origin xyz="0.0026089441594678298 -1.3189703553351252e-07 2.8695680726054107e-07"/>
-      <mass value="1.806"/>
+      <mass value="2.268"/>
       <inertia ixx="0.005201566367065" ixy="0.0" ixz="0.0" iyy="0.002818241393321" iyz="0.0" izz="0.002818241393321"/>
     </inertial>
     <visual>
@@ -289,7 +288,7 @@
   <link name="wheel_2">
     <inertial>
       <origin xyz="0.0026089441594678298 -1.3189703553351252e-07 2.8695680726054107e-07"/>
-      <mass value="1.806"/>
+      <mass value="2.268"/>
       <inertia ixx="0.005201566367065" ixy="0.0" ixz="0.0" iyy="0.002818241393321" iyz="0.0" izz="0.002818241393321"/>
     </inertial>
     <visual>
@@ -362,7 +361,7 @@
   <link name="wheel_3">
     <inertial>
       <origin xyz="0.0026089441594678298 -1.3189703553351252e-07 2.8695680726054107e-07"/>
-      <mass value="1.806"/>
+      <mass value="2.268"/>
       <inertia ixx="0.005201566367065" ixy="0.0" ixz="0.0" iyy="0.002818241393321" iyz="0.0" izz="0.002818241393321"/>
     </inertial>
     <visual>
@@ -435,7 +434,7 @@
   <link name="wheel_4">
     <inertial>
       <origin xyz="0.0026089441594678298 -1.3189703553351252e-07 2.8695680726054107e-07"/>
-      <mass value="1.806"/>
+      <mass value="2.268"/>
       <inertia ixx="0.005201566367065" ixy="0.0" ixz="0.0" iyy="0.002818241393321" iyz="0.0" izz="0.002818241393321"/>
     </inertial>
     <visual>
