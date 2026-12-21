@@ -67,7 +67,7 @@ over "galbot_one_golf"
         )
         {
             float drive:angular:physics:damping = 10000
-            float drive:angular:physics:maxForce = 1000
+            float drive:angular:physics:maxForce = 281
             float drive:angular:physics:stiffness = 100000
             float drive:angular:physics:targetPosition = 0
             uniform token drive:angular:physics:type = "force"
@@ -94,7 +94,7 @@ over "galbot_one_golf"
         )
         {
             float drive:angular:physics:damping = 10000
-            float drive:angular:physics:maxForce = 1000
+            float drive:angular:physics:maxForce = 281
             float drive:angular:physics:stiffness = 100000
             float drive:angular:physics:targetPosition = 0
             uniform token drive:angular:physics:type = "force"
@@ -121,7 +121,7 @@ over "galbot_one_golf"
         )
         {
             float drive:angular:physics:damping = 10000
-            float drive:angular:physics:maxForce = 1000
+            float drive:angular:physics:maxForce = 140
             float drive:angular:physics:stiffness = 100000
             float drive:angular:physics:targetPosition = 0
             uniform token drive:angular:physics:type = "force"
@@ -148,7 +148,7 @@ over "galbot_one_golf"
         )
         {
             float drive:angular:physics:damping = 10000
-            float drive:angular:physics:maxForce = 1000
+            float drive:angular:physics:maxForce = 51
             float drive:angular:physics:stiffness = 100000
             float drive:angular:physics:targetPosition = 0
             uniform token drive:angular:physics:type = "force"
@@ -175,7 +175,7 @@ over "galbot_one_golf"
         )
         {
             float drive:angular:physics:damping = 10000
-            float drive:angular:physics:maxForce = 1000
+            float drive:angular:physics:maxForce = 51
             float drive:angular:physics:stiffness = 100000
             float drive:angular:physics:targetPosition = 0
             uniform token drive:angular:physics:type = "force"

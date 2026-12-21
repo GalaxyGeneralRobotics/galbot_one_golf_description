@@ -54,7 +54,7 @@
         <parent link="leg_base_link"/>
         <child link="leg_link1"/>
         <axis xyz="0 0 1"/>
-        <limit effort="169" lower="0.0" upper="0.9374" velocity="1"/>
+        <limit effort="281" lower="0.0" upper="0.9374" velocity="1"/>
     </joint>
 
     <link name="leg_link2">
@@ -86,7 +86,7 @@
         <parent link="leg_link1"/>
         <child link="leg_link2"/>
         <axis xyz="0 0 1"/>
-        <limit effort="169" lower="0.0" upper="2.5847" velocity="1"/>
+        <limit effort="281" lower="0.0" upper="2.5847" velocity="1"/>
     </joint>
 
     <link name="leg_link3">
@@ -117,7 +117,7 @@
         <parent link="leg_link2"/>
         <child link="leg_link3"/>
         <axis xyz="0 0 1"/>
-        <limit effort="84" lower="0.0" upper="2.3262" velocity="1"/>
+        <limit effort="140" lower="0.0" upper="2.3262" velocity="1"/>
     </joint>
 
     <link name="leg_link4">
@@ -143,7 +143,7 @@
         <parent link="leg_link3"/>
         <child link="leg_link4"/>
         <axis xyz="0 0 1"/>
-        <limit effort="30" lower="-1.5906" upper="1.5906" velocity="1"/>
+        <limit effort="51" lower="-1.5906" upper="1.5906" velocity="1"/>
     </joint>
 
     <xacro:if value="$(arg enable_joint5)">
@@ -161,7 +161,7 @@
             <parent link="leg_link4"/>
             <child link="leg_link5"/>
             <axis xyz="0 0 1"/>
-            <limit effort="30" lower="-0.1645" upper="0.1645" velocity="1"/>
+            <limit effort="51" lower="-0.1645" upper="0.1645" velocity="1"/>
         </joint>
 
         <link name="leg_end_effector_mount_link"/>

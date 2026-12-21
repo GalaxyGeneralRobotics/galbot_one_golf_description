@@ -707,11 +707,11 @@
   </asset>
 
   <actuator>
-    <position name="leg_joint1" joint="leg_joint1" kp="10000.0" kv="2000.0" ctrlrange="0.0 0.9374" forcerange="-420.0 420.0" />
-    <position name="leg_joint2" joint="leg_joint2" kp="10000.0" kv="2000.0" ctrlrange="0.0 2.5847" forcerange="-420.0 420.0" />
-    <position name="leg_joint3" joint="leg_joint3" kp="6000.0" kv="600.0" ctrlrange="0.0 2.3262" forcerange="-280.0 280.0" />
-    <position name="leg_joint4" joint="leg_joint4" kp="1600.0" kv="160.0" ctrlrange="-1.5906 1.5906" forcerange="-200.0 200.0" />
-    <position name="leg_joint5" joint="leg_joint5" kp="1600.0" kv="160.0" ctrlrange="-0.1645 0.1645" forcerange="-100.0 100.0" />
+    <position name="leg_joint1" joint="leg_joint1" kp="10000.0" kv="2000.0" ctrlrange="0.0 0.9374" forcerange="-281.0 281.0" />
+    <position name="leg_joint2" joint="leg_joint2" kp="10000.0" kv="2000.0" ctrlrange="0.0 2.5847" forcerange="-281.0 281.0" />
+    <position name="leg_joint3" joint="leg_joint3" kp="6000.0" kv="600.0" ctrlrange="0.0 2.3262" forcerange="-140.0 140.0" />
+    <position name="leg_joint4" joint="leg_joint4" kp="1600.0" kv="160.0" ctrlrange="-1.5906 1.5906" forcerange="-51.0 51.0" />
+    <position name="leg_joint5" joint="leg_joint5" kp="1600.0" kv="160.0" ctrlrange="-0.1645 0.1645" forcerange="-51.0 51.0" />
     <position name="head_joint1" joint="head_joint1" kp="340.0" kv="34.0" ctrlrange="-1.5208 1.5208" forcerange="-10.0 10.0" />
     <position name="head_joint2" joint="head_joint2" kp="340.0" kv="34.0" ctrlrange="-0.2143461 0.4935988" forcerange="-10.0 10.0" />
     <position name="left_arm_joint1" joint="left_arm_joint1" kp="5000.0" kv="500.0" ctrlrange="-3.00432619 3.00432619" forcerange="-180.0 180.0" />

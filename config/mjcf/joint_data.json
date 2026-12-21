@@ -8,8 +8,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -420,
-          420
+          -281,
+          281
         ],
         "kv": 2000,
         "kp": 10000,
@@ -30,8 +30,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -420,
-          420
+          -281,
+          281
         ],
         "kv": 2000,
         "kp": 10000,
@@ -52,8 +52,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -280,
-          280
+          -140,
+          140
         ],
         "kv": 600,
         "kp": 6000,
@@ -74,8 +74,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -200,
-          200
+          -51,
+          51
         ],
         "kv": 160,
         "kp": 1600,
@@ -96,8 +96,8 @@
       "actuator": {
         "actuator_type": "position",
         "forcerange": [
-          -100,
-          100
+          -51,
+          51
         ],
         "kv": 160,
         "kp": 1600,
